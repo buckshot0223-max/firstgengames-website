@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latchkey | Free on Google Play | First Gen Studios</title>
+<meta name="description" content="Home at 3:00. Mom's back at 5:30. Latchkey is a free game about being a latchkey kid in the 70s and 80s. Get it on Google Play.">
+<meta property="og:title" content="Latchkey: free on Google Play">
+<meta property="og:description" content="Home at 3:00. Mom's back at 5:30. Get the chores done before Mom pulls in the driveway.">
+<meta property="og:image" content="https://firstgengames.com/latchkey/feature_graphic.jpg">
+<meta property="og:url" content="https://firstgengames.com/latchkey/">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800&family=Exo+2:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Exo 2",system-ui,"Segoe UI",Arial,sans-serif;color:#e9eefc;line-height:1.6;background:radial-gradient(ellipse at 50% 0,#0b2a6b 0,transparent 60%),#020615;min-height:100vh}
+  main{max-width:760px;margin:0 auto;padding:18px 18px 48px;text-align:center}
+  img{display:block;width:100%;height:auto;border-radius:14px;border:2px solid #f5b942}
+  h1{font-size:1.7rem;line-height:1.25;margin:22px 0 8px}
+  p{font-size:1.12rem;color:#c5d0ea}
+  .get{display:block;margin:22px auto 8px;padding:20px 18px;border-radius:12px;background:linear-gradient(180deg,#ffd77a,#f5b942);color:#1a1000;font-weight:800;font-size:1.3rem;text-decoration:none;box-shadow:0 0 28px rgba(245,185,66,.45)}
+  .get:hover{box-shadow:0 0 40px rgba(245,185,66,.75)}
+  .small{font-size:1rem;color:#9fb0d6;margin-bottom:26px}
+  .trailer{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;padding:0;background:#000;border-radius:14px;overflow:hidden;cursor:pointer}
+  .trailer img{height:100%;object-fit:cover}
+  .trailer span{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:#f5b942}
+  .trailer span::after{content:"";position:absolute;left:33px;top:24px;border-left:28px solid #1a1000;border-top:18px solid transparent;border-bottom:18px solid transparent}
+  .trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  ul{list-style:none;text-align:left;margin:26px auto 0;max-width:520px}
+  li{padding:5px 0 5px 28px;position:relative;font-weight:600}
+  li::before{content:"\2605";position:absolute;left:0;color:#f5b942}
+  footer{margin-top:34px;font-size:.95rem}
+  a{color:#4aa8ff}
+</style>
+</head>
+<body>
+<main>
+  <img src="feature_graphic.jpg" width="1024" height="500" alt="Latchkey: a latchkey kid and his dog in a 70s house">
+  <h1>Were you a latchkey kid?</h1>
+  <p>Home at 3:00. Mom's back at 5:30. Get the chores done before she pulls in the driveway, in a house straight out of the 70s and 80s.</p>
+  <a class="get" href="https://play.google.com/store/apps/details?id=com.firstgenstudios.latchkey">GET IT FREE ON GOOGLE PLAY</a>
+  <p class="small">For Android phones and tablets. Coming soon to iPhone (iOS).</p>
+  <button class="trailer" type="button" data-yt="EmfItJ6m-0U" aria-label="Play the Latchkey trailer"><img src="trailer.jpg" alt=""><span></span></button>
+  <ul>
+    <li>Race the clock before Mom gets home</li>
+    <li>A new week of the school year every week</li>
+    <li>Big Sis, Little Sis and the family dog</li>
+    <li>Free to play, no account needed</li>
+  </ul>
+  <a class="get" href="https://play.google.com/store/apps/details?id=com.firstgenstudios.latchkey">PLAY LATCHKEY</a>
+  <footer><a href="../">First Gen Studios</a> &nbsp;|&nbsp; <a href="../privacy.html">Privacy Policy</a></footer>
+</main>
+<script>
+document.querySelector('.trailer').addEventListener('click', function () {
+  var d = document.createElement('div'); d.className = 'trailer';
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+  f.title = 'Latchkey trailer'; f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  d.appendChild(f); this.replaceWith(d);
+});
+</script>
+</body>
+</html>
