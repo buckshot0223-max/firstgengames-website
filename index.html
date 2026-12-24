@@ -178,6 +178,13 @@
   .art-spades .c4 { transform:rotate(24deg); animation:cardlift 2.4s ease-in-out infinite; }
   @keyframes cardlift { 0%,100% { transform:rotate(24deg) translateY(0); } 50% { transform:rotate(24deg) translateY(-16px); } }
   @media (prefers-reduced-motion:reduce) { .art-spades .c4 { animation:none; } }
+
+  /* ---------- trailers (nothing loads from YouTube until someone presses play) ---------- */
+  .trailer { grid-column:1/-1; position:relative; display:block; width:100%; max-width:820px; margin:0 auto; padding:0; aspect-ratio:16/9; border:2px solid var(--gold); border-radius:14px; overflow:hidden; background:#000; cursor:pointer; box-shadow:0 0 30px rgba(74,168,255,.25); }
+  .trailer img, .trailer iframe { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border:0; display:block; }
+  .trailer .play { position:absolute; left:50%; top:50%; width:84px; height:84px; margin:-42px 0 0 -42px; border-radius:50%; background:linear-gradient(180deg,var(--gold2),var(--gold)); box-shadow:0 0 34px rgba(0,0,0,.7); transition:transform .15s; }
+  .trailer .play::after { content:""; position:absolute; left:33px; top:24px; border-left:28px solid #1a1000; border-top:18px solid transparent; border-bottom:18px solid transparent; }
+  .trailer:hover .play { transform:scale(1.08); }
 </style>
 </head>
 <body>
@@ -223,8 +230,9 @@
         NOW ON GOOGLE PLAY
       </span>
       <h3>SPADES: CARD NIGHT</h3>
-      <p>Our first game is out! The classic card game from the kitchen table and the break room, now on your phone. Team up with your partner Maverick against Jolene and Duke, bid your tricks, and race to 500.</p>
+      <p>Our first game is out! The classic card game from the kitchen table and the break room, now on your phone. Tired of the same old players? Pick your own crew from 12 characters, bid your tricks, and race to 500.</p>
       <ul class="features">
+        <li>Pick your partner and opponents</li>
         <li>Classic partner Spades, race to 500</li>
         <li>Big, easy-to-read cards</li>
         <li>Play with Jokers, or turn them off</li>
@@ -244,6 +252,10 @@
         <span><small>Get it on</small><strong>Google Play</strong></span>
       </a>
     </div>
+    <button class="trailer" type="button" data-yt="-TKv06snedE" aria-label="Play the Spades: Card Night trailer">
+      <img src="spades/trailer.jpg" alt="Spades: Card Night trailer: pick your own crew" loading="lazy">
+      <span class="play"></span>
+    </button>
   </div>
 
   <div class="card">
@@ -373,9 +385,21 @@
 
 <footer>
   <p>&copy; 2026 First Gen Studios, a DBA of Helping Hands Senior Errand Service LLC. All rights reserved.</p>
-  <p style="margin-top:10px"><a href="privacy.html">Privacy Policy</a> <a href="mailto:info@firstgengames.com">Support</a></p>
+  <p style="margin-top:10px"><a href="https://www.youtube.com/@FirstGenStudiosGames">YouTube</a> <a href="privacy.html">Privacy Policy</a> <a href="mailto:info@firstgengames.com">Support</a></p>
   <p style="margin-top:10px;font-size:.75rem;opacity:.7">Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </footer>
 
+<script>
+document.querySelectorAll('.trailer').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var d = document.createElement('div'); d.className = 'trailer'; d.style.cursor = 'default';
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+    f.title = b.getAttribute('aria-label').replace('Play the ', ''); f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    d.appendChild(f); b.replaceWith(d);
+  });
+});
+</script>
 </body>
 </html>
