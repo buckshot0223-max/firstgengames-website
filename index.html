@@ -192,6 +192,8 @@
   .shop-intro { color:var(--muted); font-size:1.1rem; margin-bottom:26px; }
   .shop-grid { display:grid; gap:20px; grid-template-columns:repeat(2,1fr); }
   @media (min-width:900px) { .shop-grid { grid-template-columns:repeat(4,1fr); } }
+  @media (min-width:900px) { .shop-grid3 { grid-template-columns:repeat(3,1fr); } }
+  .shop-sub { font-size:1.25rem; letter-spacing:2px; color:var(--gold2); margin:44px 0 20px; }
   .shop-item { display:flex; flex-direction:column; background:linear-gradient(160deg,var(--panel2),var(--panel)); border:1px solid rgba(74,168,255,.3); border-radius:16px; overflow:hidden; }
   a.shop-item { text-decoration:none; transition:transform .15s, box-shadow .15s; }
   a.shop-item:hover { transform:translateY(-3px); box-shadow:0 0 28px rgba(245,185,66,.4); }
@@ -415,7 +417,7 @@
 
 <section id="shop">
   <h2>SHOP</h2>
-  <p class="shop-intro">Wear the X. Every piece has our logo stitched on, not printed.</p>
+  <p class="shop-intro">Wear the X. All of our clothes and hats have the logo stitched on, not printed.</p>
   <div class="shop-grid">
     <a class="shop-item" href="https://firstgenstudios.printful.me/product/first-gen-studios-hoodie">
       <img src="shop/hoodie.jpg" width="680" height="680" loading="lazy" alt="Cream hoodie with the First Gen Studios logo on the left chest">
@@ -498,8 +500,71 @@
       </div>
     </a>
   </div>
+  <h3 class="shop-sub">CUPS, COASTERS &amp; MORE</h3>
+  <div class="shop-grid shop-grid3">
+    <a class="shop-item" href="https://firstgenstudios.printful.me/product/first-gen-studios-mug">
+      <img src="shop/mug.jpg" width="680" height="680" loading="lazy" alt="White coffee mug with the First Gen Studios logo">
+      <div class="shop-info">
+        <h3>MUG</h3>
+        <p class="shop-price">$16</p>
+        <p>White ceramic with the logo on both sides. Microwave and dishwasher safe.</p>
+        <p class="shop-size">Size: 11 oz</p>
+        <span class="shop-go">BUY NOW</span>
+      </div>
+    </a>
+    <a class="shop-item" href="https://firstgenstudios.printful.me/product/first-gen-studios-tumbler">
+      <img src="shop/tumbler.jpg" width="680" height="680" loading="lazy" alt="Navy steel tumbler with gold bands, a lid and a steel straw">
+      <div class="shop-info">
+        <h3>TUMBLER</h3>
+        <p class="shop-price">$36</p>
+        <p>Stainless steel in navy and gold, with a lid and a steel straw.</p>
+        <p class="shop-size">Size: 20 oz</p>
+        <span class="shop-go">BUY NOW</span>
+      </div>
+    </a>
+    <a class="shop-item" href="https://firstgenstudios.printful.me/product/first-gen-studios-notebook">
+      <img src="shop/notebook.jpg" width="680" height="680" loading="lazy" alt="Navy spiral notebook with the First Gen Studios logo">
+      <div class="shop-info">
+        <h3>NOTEBOOK</h3>
+        <p class="shop-price">$20</p>
+        <p>Spiral bound with a soft-touch cover and 140 dotted pages.</p>
+        <p class="shop-size">Size: 5.5 x 8.5 inches</p>
+        <span class="shop-go">BUY NOW</span>
+      </div>
+    </a>
+    <a class="shop-item" href="https://firstgenstudios.printful.me/product/spades-card-night-coaster">
+      <img src="shop/coaster-spades.jpg" width="680" height="680" loading="lazy" alt="Green Spades: Card Night coaster with three aces">
+      <div class="shop-info">
+        <h3>SPADES COASTER</h3>
+        <p class="shop-price">$10</p>
+        <p>For card night. Glossy top, cork back. Sold one at a time.</p>
+        <p class="shop-size">Size: 3.74 inches square</p>
+        <span class="shop-go">BUY NOW</span>
+      </div>
+    </a>
+    <a class="shop-item" href="https://firstgenstudios.printful.me/product/dominoes-game-night-coaster">
+      <img src="shop/coaster-dominoes.jpg" width="680" height="680" loading="lazy" alt="Green Dominoes: Game Night coaster with three dominoes">
+      <div class="shop-info">
+        <h3>DOMINOES COASTER</h3>
+        <p class="shop-price">$10</p>
+        <p>For game night. Glossy top, cork back. Sold one at a time.</p>
+        <p class="shop-size">Size: 3.74 inches square</p>
+        <span class="shop-go">BUY NOW</span>
+      </div>
+    </a>
+    <a class="shop-item" href="https://firstgenstudios.printful.me/product/first-gen-studios-sticker">
+      <img src="shop/sticker.jpg" width="680" height="680" loading="lazy" alt="Round navy and gold First Gen Studios sticker">
+      <div class="shop-info">
+        <h3>STICKER</h3>
+        <p class="shop-price">$5</p>
+        <p>Tough vinyl that goes on without bubbles.</p>
+        <p class="shop-size">Size: 3 inches</p>
+        <span class="shop-go">BUY NOW</span>
+      </div>
+    </a>
+  </div>
   <div class="shop-buy"><a class="btn btn-gold" href="https://firstgenstudios.printful.me/">VISIT THE FULL STORE</a></div>
-  <p class="shop-note"><strong>Check your size before you order.</strong> Everything is made to order, so we can&rsquo;t take it back for the wrong size or color. Bigger sizes cost a little more. Ships to US addresses only, with shipping and tax added at checkout. Made, sold and shipped by Printful, our merchandise partner.</p>
+  <p class="shop-note"><strong>Check your size and color before you order.</strong> Everything is made to order, so we can&rsquo;t take it back for the wrong size or color. Bigger sizes cost a little more. Ships to US addresses only, with shipping and tax added at checkout. Made, sold and shipped by Printful, our merchandise partner.</p>
 </section>
 
 <section id="about">
